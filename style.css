@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Mogra&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Boldonse&family=Mogra&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Boldonse&family=Londrina+Solid:wght@100;300;400;900&family=Mogra&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+.accueil{
+    background-color: rgb(0, 0, 0);
+    color: white;
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    padding: 25px 4%;
+    position: relative;
+}
+
+.accueil h1{ 
+    font-family: 'Boldonse';
+    font-size: clamp(50px,9vw, 110px);
+    line-height: 1.50;
+
+}
+
+.accueil h1 span{
+    display: block;
+    position: relative;
+    left: 450px;
+}
+
+.signature{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-weight: bold;
+    font-family: 'Mogra';
+    text-align: right;
+}
+
+.decouvrir{
+    position: absolute;
+    bottom: 8%;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Londrina Solid';
+}
+
+.decouvrir span{
+    font-size: 35px;
+}
+
+body {
+    background-color: black;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+.information{
+    background-color: #BFA27B;
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    color: white;
+}
+
+.titre-information{
+    position: absolute;
+    top: 20px;
+    left: 4%;
+    font-size: clamp(50px,8vw,80px);
+    line-height: 1.50;
+    letter-spacing: normal;
+    font-family: 'Boldonse';
+}
+
+.texte-droite{
+    position: absolute;
+    top: 32%;
+    right: 8%;
+    width: 35%;
+    font-size: 18px;
+    line-height: 1.3;
+}
+
+.texte-gauche{
+    position: absolute;
+    top: 58%;
+    left: 8%;
+    width: 32%;
+    font-size: 18px;
+    line-height: 1.3;
+}
+
+.projets{
+    background-color: #ECCEA4;
+    width: 100%;
+    height: 100vh;
+}
+
+.Contact{
+    background-color: black;
+    color: white;
+    width: 100%;
+    height: 100vh;
+}
