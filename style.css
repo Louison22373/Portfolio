@@ -44,7 +44,8 @@ html{
 .accueil h1 span{
     display: block;
     position: relative;
-    left: 450px;
+    left: 0px;
+    margin-left: 25%;
 }
 
 .signature{
@@ -138,36 +139,68 @@ body {
 .projets{
     background-color: #ECCEA4;
     width: 100%;
-    height: 100vh;
+    height: 140vh;
     position: relative;
     color: white;
 }
 
-.projet{
+.projet {
     position: absolute;
+    display: block;
     width: 30%;
-    height: 25%;
 }
 
-.projet img{
+.projet img {
     width: 100%;
-    height: 100%;
-    object-fit: cover;
+    height: auto;
+    object-fit: contain;
     border-radius: 20px;
+    display: block;
 }
 
 .projet-1 {
-    top: 25%;
+    top: 18%;
     left: 8%;
+    width: 40%;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.projet-1 img{
+    border-radius: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.projet-1:hover img {
+    transform: scale(1.03);
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.35);
+}
+
+.projet-1:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.35);
 }
 
 .projet-2 {
-    top: 45%;
+    top: 48%;
     right: 8%;
+    width: 20%;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.projet-2 :hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.35);
+
+}
+
+.projet-2 img{
+    transition: transform 0.3s ease, box-shadow 0.3s ease;    
 }
 
 .projet-3 {
-    top: 68%;
+    top: 78%;
     left: 8%;
 }
 
@@ -192,28 +225,30 @@ body {
 
 .texte-projet-1 {
     position: absolute;
-    top: 30%;
+    top: 21%;
     left: 42%;
-    width: 32%;
+    width: 40%;
     font-family: 'Londrina Solid';
+    font-size: 18px;
 }
 
 .texte-projet-2 {
     position: absolute;
     top: 52%;
-    left: 15%;
-    width: 32%;
+    left: 8%;
+    width: 40%;
     font-family: 'Londrina Solid';
+    font-size: 18px;
 }
 
 .texte-projet-3 {
     position: absolute;
-    top: 77%;
-    left: 46%;
-    width: 32%;
+    top: 78%;
+    left: 42%;
+    width: 40%;
     font-family: 'Londrina Solid';
+    font-size: 18px;
 }
-
 .Contact{
     background-color: black;
     color: white;
