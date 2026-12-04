@@ -35,15 +35,19 @@
         <h1 class="titre-projets">
             <span>Mes</span><br>projets
         </h1>
-    <div class="projet projet-1">
-        <a href="Exo tp drum/index.html" target="_blank" class="projet projet-1">
-        <img src="images/projet1.png" alt="Projet 1">
-        </a>
-    </div>
-
-    <div class="projet projet-2">
-        <img src="images/projet2.png" alt="Projet 2">
-    </div>
+        <div class="projet-container projet-container-1">
+            <h2>Projet Drum pad</h2>
+            <a href="Exo tp drum/index.html" target="_blank" class="projet projet-1">
+            <img src="images/projet1.png" alt="Projet 1">
+            </a>
+        </div>
+        
+        <div class="projet-container projet-container-2">
+            <h2> Projet Combat</h2>
+            <a href="https://louison-tp-combat.prepa.garage404.com/" target="_blank" class="projet projet-2">
+            <img src="images/projet2.png" alt="Projet 2">
+            </a>
+        </div>
 
     <div class="projet projet-3">
         <img src="images/projet3.png" alt="Projet 3">
@@ -61,7 +65,7 @@
 
     <script>
         const titres = document.querySelectorAll(
-            '.titre-information, .titre-projets, .titre-contact'
+            '.titre-information, .titre-projets, .titre-contact, .texte-projet-1, .texte-projet-2, .texte-projet-3, .texte-droite, .texte-gauche, .projet-3, .projet-container'
         );
 
         function afficherTitres() {
